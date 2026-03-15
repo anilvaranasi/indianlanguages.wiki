@@ -1,0 +1,75 @@
+
+# 🌼 Welcome to **Lalo Learning Hub**
+A multilingual space exploring **Sanskrit**, **Telugu**, **Hindi**, and cross‑cultural connections between **Hindu** and **Chinese** traditions.  
+This wiki organizes languages, culture, literature, and comparative studies in a clean, structured, easily searchable format.
+
+---
+
+## 📜 Sanskrit
+Sanskrit (संस्कृतम्) is India’s foundational classical language, shaping philosophy, literature, ritual sciences, and the linguistic roots of many Indian languages.
+
+👉 **Explore:** [[Sanskrit]]
+
+---
+
+## 🎵 Telugu
+Telugu (తెలుగు) is a major Dravidian language with rich literature, poetry, grammar, and oral heritage. Learn vocabulary, phrases, grammar basics, and curated literary explorations.
+
+👉 **Explore:** [[Telugu]]
+
+---
+
+## 🪔 Hindi
+One of India’s most widely spoken languages, Hindi enables communication across regions. This section includes grammar, vocabulary, translation guides, and cultural notes.
+
+👉 **Explore:** [[Hindi]]
+
+---
+
+## 🟣 Telangana
+The region of **Telangana (తెలంగాణ)** blends Deccan heritage with modern identity — festivals like **Bathukamma** and **Bonalu**, Telangana Telugu, and people’s poets such as **Kaloji**. Start here for history, culture, symbols, and dialect features.
+
+👉 **Explore:** [[Telangana]]
+
+---
+
+## 🌏 Culture Comparisons (Hindu ↔ Chinese)
+Discover parallels in rituals, mythology, ethics, festivals, and philosophical worldviews between **Bharatiya** and **Chinese** civilizations.
+
+👉 **Explore:** [[Culture]]
+
+---
+
+## 🎉 Festivals & Shared Traditions
+Explore major festivals, symbolic meanings, seasonal rituals, and cultural overlaps between Hindu and Chinese calendars.
+
+👉 **Explore:** [[Festivals]]
+
+---
+
+## 📚 Featured Articles
+Well‑structured, answer‑first articles designed for quick understanding, cross‑language learners, and AI search engines.
+
+👉 **Explore:** [[Featured-Articles]]
+
+---
+
+## 📁 Navigation
+For easier browsing, use the left sidebar or jump to these hubs:
+
+- [[Language-Index]]
+- [[Culture-Index]]
+- [[Festivals-Index]]
+- [[Articles-Index]]
+- [[Telangana-Index]]
+
+---
+
+## 🏷️ Tags
+`Sanskrit` `Telugu` `Hindi` `Telangana` `Chinese culture` `Comparative culture` `Festivals` `Language learning` `Translation`
+
+---
+
+## 👤 Maintainer
+**Srinivas Anil Kumar Varanasi**  
+Contributions welcome — create issues or submit improvements!

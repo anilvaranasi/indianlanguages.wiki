@@ -1,0 +1,77 @@
+
+# 📜 Telugu: A Living Language of Story and Song
+
+Telugu (తెలుగు) is a living, breathing language woven into storytelling, music, cinema, poetry, and everyday conversation. Its rhythm and melody carry centuries of expression, philosophy, and cultural depth.
+
+This page introduces Telugu as more than grammar — it is a window into heritage, identity, and lived experience.
+
+---
+## 🌟 What You Will Find Here
+
+- **Core Concepts:** Pronunciation, script basics, sentence structure, and beginner‑friendly phrases.
+- **Learning Resources:** Hand‑picked books, guides, and practice materials.
+- **Cultural Context:** How Telugu connects to customs, literature, oral history, and community life.
+
+---
+## 🗣️ Telugu for Everyday Speaking
+Practical expressions to help you speak naturally:
+
+| English | Telugu | Transliteration |
+|--------|--------|----------------|
+| Hello | నమస్కారం | namaskāram |
+| How are you? | మీరు ఎలా ఉన్నారు? | mīru elā unnāru? |
+| Thank you | ధన్యవాదాలు | dhanyavādālu |
+| Yes / No | అవును / కాదు | avunu / kādu |
+
+---
+## 📖 Stories That Teach
+Short tales, dialogues, and cultural anecdotes coming soon:
+- Story‑based vocabulary learning  
+- Everyday conversations  
+- Cultural idioms and metaphors  
+
+---
+## 🧩 Telugu Grammar (Simple & Clear)
+
+### Sentence Structure
+Telugu typically follows: **Subject – Object – Verb (SOV)**
+
+Example:
+- నేను నీకు చెబుతాను → *I to you will tell* → “I will tell you.”
+
+### Pronouns
+- నేను — I  
+- నువ్వు / మీరు — You  
+- అతను / ఆమె — He / She  
+
+### Verb Basics
+Verbs conjugate based on gender, number, politeness, and tense.
+
+---
+## 🌉 Chinese → Telugu Learning Resources
+
+> **Note:** These titles include Unicode hyphens; they are written *exactly* as your pages are titled so links work on GitHub Wiki.
+
+- [[Chinese‐to‐Telugu]]
+- [[Chinese‑to‑Telugu‑2]]
+- [[Chinese‑to‑Telugu‑common‑phrases]]
+- [[Chinese‐to‑Telugu‐common‑phrases‑2]]
+- [[Chinese‑to‑Telugu‑common‑practice‑sentences]]
+
+Explore all in one place: [[Chinese‑to‑Telugu‑Index]]
+
+---
+## 🔗 Useful Links
+- [[Sanskrit]]
+- [[Hindi]]
+- [[Culture]]
+- [[Festivals]]
+- [[Language‑Index]]
+
+---
+## 🏷️ Tags
+`Telugu` `Language learning` `Dravidian languages` `Culture` `Chinese to Telugu`
+
+---
+## 👤 Maintainer
+**Srinivas Anil Kumar Varanasi**
