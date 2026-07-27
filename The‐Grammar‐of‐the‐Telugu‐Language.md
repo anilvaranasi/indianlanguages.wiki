@@ -136,3 +136,4 @@ Telugu nouns fall into three grammatical genders: Masculine (పుంలిం�
 
 ---
 *Added to `anilvaranasi/indianlanguages` Wiki.*
+References: https://sundarayya.org/dai-garaaamara-apha-dai-taelaugau-laaamgavaeeja
