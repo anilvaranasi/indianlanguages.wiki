@@ -1,2 +1,2 @@
 # Telugu Phrasebook
-[Grammar Reference][[The‐Grammar‐of‐the‐Telugu‐Language]]
+[[The‐Grammar‐of‐the‐Telugu‐Language]]
