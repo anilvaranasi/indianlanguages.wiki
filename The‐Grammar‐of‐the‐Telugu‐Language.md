@@ -8,7 +8,7 @@
 
 ## Navigation
 * [Back to Wiki Home](Home)
-* [Telugu Phrasebook](Telugu-Phrasebook)
+*[[Telugu‑Phrasebook]]
 
 ---
 
