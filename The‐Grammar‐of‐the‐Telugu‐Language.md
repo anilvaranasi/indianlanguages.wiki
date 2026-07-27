@@ -36,14 +36,7 @@ C. P. Brown's *Grammar of the Telugu Language* is one of the foundational 19th-c
 * **Literary / Poetical Telugu (గ్రాంథికం):** The classical, highly stylized language used in poetry and historical texts[cite: 1].
 
 ---
-
-## Book I: Orthography
-*Pages 1–48*[cite: 1]
-
-Here is the entire breakdown of **Book I: Orthography (వర్ణక్రమము)** formatted cleanly as a stand-alone, raw `.md` file for your GitHub Wiki. You can copy the code block below directly into your GitHub Wiki editor.
-
-```markdown
-# Book I: Orthography (వర్ణక్రమము)
+## Book I: Orthography (వర్ణక్రమము)
 > **Source:** *The Grammar of the Telugu Language* by Charles Philip Brown (Pages 1–48)[cite: 1]
 
 ---
