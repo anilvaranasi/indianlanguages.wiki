@@ -1,2 +1,2 @@
 # Telugu Phrasebook
-Content coming soon.
+[Grammar Reference](The-Grammar-of-the-Telugu-Language)
