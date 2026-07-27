@@ -40,13 +40,126 @@ C. P. Brown's *Grammar of the Telugu Language* is one of the foundational 19th-c
 ## Book I: Orthography
 *Pages 1–48*[cite: 1]
 
-* **Vowels (అచ్చులు):** Short and long vowels (అ, ఆ, ఇ, ఈ, ఉ, ఊ, ఋ, ౠ, ఎ, ఏ, ఐ, ఒ, ఓ, ఔ)[cite: 1].
-* **Consonants (హల్లులు):** Grouped into vargas (gutturals, palatals, cerebrals, dentals, labials)[cite: 1].
-* **Anusvara / Sunna (సున్న - ం):** Full circle representing nasalization[cite: 1].
-* **Ardhanusvara / Half-Sunna (అరసున్న - ఁ):** Used in poetry for soft nasal elision[cite: 1].
-* **Elision (సంధి):** Vowel deletion and consonant softening when words merge[cite: 1].
+Here is the entire breakdown of **Book I: Orthography (వర్ణక్రమము)** formatted cleanly as a stand-alone, raw `.md` file for your GitHub Wiki. You can copy the code block below directly into your GitHub Wiki editor.
+
+```markdown
+# Book I: Orthography (వర్ణక్రమము)
+> **Source:** *The Grammar of the Telugu Language* by Charles Philip Brown (Pages 1–48)[cite: 1]
 
 ---
+
+## Overview
+Book I establishes the fundamental mechanics of the Telugu script, the system of sounds, character classifications, diacritics, and initial phonetic merging rules (Sandhi)[cite: 1].
+
+---
+
+## 1. The Vowels (అచ్చులు / స్వరములు)
+
+Telugu vowels are categorized primarily by **Quantity (మాత్ర / Duration of Utterance)**[cite: 1].
+
+### A. Short Vowels (హ్రస్వములు - 1 Matra)
+Primary vowels pronounced with a single unit of time[cite: 1]:
+* **అ** (*a*) — Short guttural vowel (as in *America*)[cite: 1].
+* **ఇ** (*i*) — Short palatal vowel (as in *pin*)[cite: 1].
+* **ఉ** (*u*) — Short labial vowel (as in *put*)[cite: 1].
+* **ఋ** (*ṛ*) — Vocalic retroflex/cerebral (*ri* / *ru* sound)[cite: 1].
+* **ఌ** (*ḷ*) — Vocalic dental (archaic/rare, used in specialized Sanskrit derivations)[cite: 1].
+* **ఎ** (*e*) — Short palatal-guttural vowel (as in *bed*)[cite: 1].
+* **ఒ** (*o*) — Short labial-guttural vowel (as in *lot*)[cite: 1].
+
+### B. Long Vowels (దీర్ఘములు - 2 Matras)
+Vowels requiring double the duration of short vowels[cite: 1]:
+* **ఆ** (*ā*) — Long guttural (as in *father*)[cite: 1].
+* **ఈ** (*ī*) — Long palatal (as in *machine*)[cite: 1].
+* **ఊ** (*ū*) — Long labial (as in *rule*)[cite: 1].
+* **ౠ** (*ṝ*) — Long vocalic retroflex[cite: 1].
+* **ౡ** (*ḹ*) — Long vocalic dental (archaic/theoretical)[cite: 1].
+* **ఏ** (*ē*) — Long palatal-guttural (as in *mate*)[cite: 1].
+* **ఓ** (*ō*) — Long labial-guttural (as in *go*)[cite: 1].
+
+### C. Diphthongs (సంధ్యక్షరములు)
+Compound vowel sounds[cite: 1]:
+* **ఐ** (*ai*) — Combination of *a* + *i* (as in *aisle*)[cite: 1].
+* **ఔ** (*au*) — Combination of *a* + *u* (as in *cow*)[cite: 1].
+
+---
+
+## 2. Consonants (హల్లులు / వ్యంజనములు)
+
+Consonants are grouped into **Vargas (కవర్గాది వర్గములు)** based on the active organ of speech used to produce them[cite: 1].
+
+### A. Categorized Consonants (వර්ගీయాక్షరములు)
+
+Each Class (Varga) consists of 5 types of sounds[cite: 1]:
+1. **Hard Unaspirated (అల్పప్రాణ - పరుషములు)**
+2. **Hard Aspirated (మహాప్రాణ)**
+3. **Soft Unaspirated (అల్పప్రాణ - సరళములు)**
+4. **Soft Aspirated (మహాప్రాణ)**
+5. **Nasal (అనునాసికములు)**
+
+| Varga / Category | Unaspirated Hard | Aspirated Hard | Unaspirated Soft | Aspirated Soft | Nasal |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Gutturals (కవర్గ)** *(Throat)* | క (*ka*) | ఖ (*kha*) | గ (*ga*) | ఘ (*gha*) | ఙ (*ṅa*) |
+| **Palatals (చవర్గ)** *(Palate)* | చ (*ca*) | ఛ (*cha*) | జ (*ja*) | ఝ (*jha*) | ఞ (*ña*) |
+| **Retroflex (టవర్గ)** *(Roof of mouth)* | ట (*ṭa*) | ఠ (*ṭha*) | డ (*ḍa*) | ఢ (*ḍha*) | ణ (*ṇa*) |
+| **Dentals (తవర్గ)** *(Teeth)* | త (*ta*) | థ (*tha*) | ద (*da*) | ధ (*dha*) | న (*na*) |
+| **Labials (పవర్గ)** *(Lips)* | ప (*pa*) | ఫ (*pha*) | బ (*ba*) | భ (*bha*) | మ (*ma*) |
+
+### B. Uncategorized Consonants (అవర్గీయాక్షరములు)
+
+* **Semivowels & Liquids (అంతస్థములు):** 
+  * య (*ya*), ర (*ra*), ల (*la*), వ (*va*), ళ (*ḷa* - retroflex L), ఱ (*ṟa* - hard/trilled R)[cite: 1].
+* **Sibilants & Aspirate (ఊష్మములు):** 
+  * శ (*śa* - palatal sh), ష (*ṣa* - retroflex sh), స (*sa* - dental s), హ (*ha* - aspirate)[cite: 1].
+
+---
+
+## 3. Special Diacritics & Nasal Symbols
+
+### 1. Anusvara / Sunna (సున్న - ం)
+* **Full Circle (పూర్ణానుస్వారము):** Acts as a universal nasal substitute before consonants[cite: 1].
+  * Before Gutturals (క, ఖ, గ, ఘ) $\rightarrow$ Pronounced as *ṅ* (e.g., అంగం)[cite: 1].
+  * Before Palatals (చ, ఛ, జ, ఝ) $\rightarrow$ Pronounced as *ñ* (e.g., మంచం)[cite: 1].
+  * Before Retroflexes (ట, ఠ, డ, ఢ) $\rightarrow$ Pronounced as *ṇ* (e.g., కుండ)[cite: 1].
+  * Before Dentals (త, థ, ద, ధ) $\rightarrow$ Pronounced as *n* (e.g., అంతం)[cite: 1].
+  * Before Labials (ప, ఫ, బ, భ) $\rightarrow$ Pronounced as *m* (e.g., పంపకం)[cite: 1].
+
+### 2. Ardhanusvara / Half-Sunna (అరసున్న - ఁ)
+* Indicates a light, half-nasalized vowel sound[cite: 1]. 
+* Strictly preserved in classical poetical texts (*Granthikam*), but largely silent or dropped in modern spoken Telugu (*Vyavaharikam*)[cite: 1].
+
+### 3. Visarga (ః)
+* A soft breathy exhale sound used almost exclusively in direct Sanskrit borrowings (*Tatsama* words)[cite: 1].
+  * *Example:* దుఃఖము (*duḥkhamu* - sorrow)[cite: 1].
+
+---
+
+## 4. Double Consonants & Secondary Forms (వత్తులు)
+
+When two consonants combine without an intervening vowel, the second consonant is represented by a subscript form (Vattu)[cite: 1].
+
+* **Full Subscripts:** Retain the shape of the original letter (e.g., ట్వ, మ్ప)[cite: 1].
+* **Modified Subscripts:** Altered forms for distinct letters[cite: 1]:
+  * **క** $\rightarrow$ `్క`
+  * **త** $\rightarrow$ `్త`
+  * **న** $\rightarrow$ `్న`
+  * **మ** $\rightarrow$ `్మ`
+  * **ర** $\rightarrow$ `్ర` (also called *Prawadi* / *Rakaradi*)[cite: 1]
+  * **ల** $\rightarrow$ `్ల`
+
+---
+
+## 5. Phonetic Permutations & Sandhi Foundations (సంధి పరిచయము)
+
+Brown highlights two crucial rules for orthography[cite: 1]:
+
+1. **Parusha and Sarala Relationship:**
+   * Hard consonants (**పరుషములు**: క, చ, ట, త, ప) frequently soften into their corresponding soft consonants (**సరళములు**: గ, జ, డ, ద, బ) when compounding or following specific word classes[cite: 1].
+2. **Elision of Inherent Vowels (అత్తు / ఇత్తు / ఉత్తు లోపము):**
+   * The short vowel **అ** (*a*), **ఇ** (*i*), or **ఉ** (*u*) at the end of a word is often elided when followed immediately by another word beginning with a vowel[cite: 1].
+   * *Example:* రామ + అయ్య = రామయ్య (*Rāma + Ayya = Rāmayya*)[cite: 1].
+
+```
 
 ## Book II: The Noun
 *Pages 49–67*[cite: 1]
