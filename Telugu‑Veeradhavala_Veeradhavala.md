@@ -5308,7 +5308,6 @@ These stretches are not garbled *words* so much as the OCR engine reading a deco
 ---
 
 ## Section 4 — Literary Commentary
-
 - **Genre and lineage.** The book sits squarely in the Telugu "adbhuta-sāhasa" (wonder-and-adventure) romance tradition that flourished alongside translated European melodrama in early-20th-century Telugu popular publishing — the credited "అనువాదకుడు" (translator) on the title page suggests this may itself be a Telugu rendering of a foreign potboiler (the fortress-and-abduction plot, secret parentage, and courtroom-drama-plus-scaffold-rescue structure are stock features of that imported genre, transplanted into a durgamu/kingdom setting).
 
 - **Providence as plot engine.** The recurring apparitions at the crystal pillar, and the narrator's explicit gloss on the rescuers as God's three messengers, show a text that is comfortable resolving plot tension through divine intervention rather than pure human agency — consistent with popular didactic fiction of the period, where poetic justice is guaranteed by a moral universe rather than earned solely through the hero's cunning.
