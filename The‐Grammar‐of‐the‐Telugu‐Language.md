@@ -154,7 +154,7 @@ Brown highlights two crucial rules for orthography[cite: 1]:
 
 ```
 
-## Book II: The Noun (నామవాచకము)
+# Book II: The Noun (నామవాచకము)
 > **Source:** *The Grammar of the Telugu Language* by Charles Philip Brown (Pages 49–67)
 
 ---
@@ -297,7 +297,7 @@ Reflexive pronouns refer back to the subject of the clause (*self / oneself*)[ci
 
 ---
 
-## Book IV: The Verb (క్రియ)
+# Book IV: The Verb (క్రియ)
 > **Source:** *The Grammar of the Telugu Language* by Charles Philip Brown (Pages 81–164)[cite: 1]
 
 ---
@@ -455,7 +455,7 @@ Transforms simple verbs into causatives by inserting **-ించు** (*-inchu*
 
 ---
 
-## Book V: Syntax & Word Arrangement (వాక్యనిర్మాణము)
+# Book V: Syntax & Word Arrangement (వాక్యనిర్మాణము)
 > **Source:** *The Grammar of the Telugu Language* by Charles Philip Brown (Pages 165–180)[cite: 1]
 
 ---
@@ -471,7 +471,7 @@ Telugu is strictly a **Subject – Object – Verb (SOV)** language[cite: 1]. Th
 
 ---
 
-## Book VI: Adjectives & Noun Syntax (విశేషణములు)
+# Book VI: Adjectives & Noun Syntax (విశేషణములు)
 > **Source:** *The Grammar of the Telugu Language* by Charles Philip Brown (Pages 181–218)[cite: 1]
 
 ---
@@ -582,11 +582,11 @@ Ordinals are formed by appending **-వ** (*-va*) or **-వది** (*-vadi*) to
 * **First:** మొదటి (*modaṭi*) / ఒకటవ (*okaṭava*)[cite: 1]
 * **Second:** రెండవ (*renḍava*)[cite: 1]
 * **Third:** మూడవ (*mūḍava*)[cite: 1]
-* **Tenth:** పదవ (*padava*)[cite: 1].
+* **Tenth:** పదవ (*padava*)[cite: 1]
 
 ---
 
-## Book VII: Indeclinables, Particles & Exclamations (అవ్యయములు)
+# Book VII: Indeclinables, Particles & Exclamations (అవ్యయములు)
 > **Source:** *The Grammar of the Telugu Language* by Charles Philip Brown (Pages 219–245)
 
 ---
@@ -679,18 +679,17 @@ Interjections express sudden emotion, address, or rhetorical force.
 
 ---
 
-## Book VIII: Examination Questions
-*Pages 246–269*[cite: 1]
+## Book VIII: On Examination Questions
 
-* **Scope:** Comprehensive examination exercises evaluating fluency in morphology, roots, and participial constructions[cite: 1].
-* **Key Focus Areas:**
-  * Formation of Passive Voice using the infinitive root + పడు (*paḍu*)[cite: 1].
-  * Participial forms (Present, Past, Negative, Aorist)[cite: 1].
-  * Morphological rules regarding root suffixation (Infinitive -A roots)[cite: 1].
+- **Scope**: Comprehensive examination exercises evaluating fluency in morphology, roots, and participial constructions.
+- **Key Focus Areas**:
+  - Formation of Passive Voice using the infinitive root + `పడు` (*paḍu*).
+  - Participial forms (Present, Past, Negative, Aorist).
+  - Morphological rules regarding root suffixation (Infinitive `-A` roots).
 
 ---
 
-## Book IX: Prosody & Versification (ఛందస్సు)
+# Book IX: Prosody & Versification (ఛందస్సు)
 > **Source:** *The Grammar of the Telugu Language* by Charles Philip Brown (Pages 270–310)
 
 ---
@@ -788,7 +787,6 @@ Metres governed by unit counts (*Surya/Indra Ganas*) rather than strict letter p
 * **Tetagiti (తేటగీతి):** Each line contains 1 Surya Gana + 2 Indra Ganas + 2 Surya Ganas.
 * **Ataveladi (ఆటవెలది):** Alternates lines composed of 3 Surya Ganas + 2 Indra Ganas with lines of 5 Surya Ganas.
 * **Seesamu (సీసము):** An 8-line narrative metre, usually followed by a *Tetagiti* or *Ataveladi* stanza to complete its thought.
-
 
 ---
 
@@ -949,6 +947,7 @@ When Sandhi elision is restricted or prohibited, the glide consonant **య్** 
 
 > **Concluding Principle of C.P. Brown's Grammar:**  
 > Sandhi is not merely an artificial set of rules created by grammarians, but the natural recording of euphonic harmony and speech efficiency developed over centuries by Telugu speakers and poets alike.
+
 ---
 *Added to `anilvaranasi/indianlanguages` Wiki.*
 References: https://sundarayya.org/dai-garaaamara-apha-dai-taelaugau-laaamgavaeeja
