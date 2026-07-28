@@ -1,13 +1,4 @@
 # వీరధవళ — ద్వితీయ భాగము (Vīradhavaḷa — Part II)
-### OCR Text Restoration & Literary Study
-
-**Source file:** `వ_రధవళ02_త_ల_యద__FULL.txt` (uploaded scan/OCR output)
-**Work type:** Telugu prose fiction (a translated/adapted historical-romance novel, per the credit line "అనువాదకుడు: బర్విరాల భాగయ్య గారు" — "Translator: Barvirala Bhagayya garu"), published by Kondala Shankaraiah Garu's "Pustakamula Vyaparamu," Secunderabad–Hyderabad. This is Part II (ద్వితీయ భాగము) of the work, containing chapters 1–27 per its own table of contents, running to roughly 160 printed pages.
-
-> **Note on scope:** The scanned OCR text is ~5,480 lines long (a full short novel). Section 1 below reproduces the complete OCR output exactly as extracted, unedited, so nothing is lost. Sections 2–7 then analyze the text as a whole: the OCR's error patterns, a chapter-by-chapter plot account in English, literary commentary, a glossary, a character/timeline map, and short supporting Telugu excerpts. Given the length, the English explanation and commentary work at the chapter level (using the book's own 27-chapter table of contents as the backbone) rather than line-by-line — this keeps the analysis genuinely useful rather than mechanically padded. Happy to zoom into any single chapter in full line-by-line detail on request.
-
----
-
 ## Section 1 — Original OCR Text (unedited, full)
 
 The very first ~150 lines of the scan are the cover/frontispiece and are almost entirely OCR noise (the scanner has picked up random glyph fragments off a decorative title page/illustration rather than printed running text — this is normal for ornamented cover pages and is flagged rather than silently deleted). Readable running text begins at the printed title page around "ఆ య ఖ్‌ ఖల్‌" / "(ద్విలయభాగము)". The complete raw OCR — noise included — is preserved below inside a fenced block so formatting and line breaks match the source exactly.
