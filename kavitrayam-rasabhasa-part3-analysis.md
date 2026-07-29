@@ -326,3 +326,7 @@ Moola comparison: For Amaravati campaign, Chandrod ya description in Telugu elab
 
 ---
 *Generated via close reading of 4022 lines, keyword frequency: శృంగార 143, కీచక 79, etc.*
+
+---
+
+[Sundarayya Vignana Kendram: kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa](https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau)

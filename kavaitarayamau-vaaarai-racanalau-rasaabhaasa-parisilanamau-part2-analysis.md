@@ -312,3 +312,6 @@ This is the core of Part 2 - Nannaya's handling of improper loves.
 - **Close reading confidence:** High for Hidimba, Urvasi, Devayani, Menaka sections (lines 3000+); Medium for Dasakumara/Shukasaptati verses due to heavy garble; Low for Sanskrit slokas where OCR destroyed original.
 - **Offer:** Upload Part 3 and I will continue with Virata Parva (Keechaka-Draupadi etc.) and maintain cumulative character graph.
 
+---
+
+[Sundarayya Vignana Kendram: kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa](https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau)

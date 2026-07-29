@@ -4018,5 +4018,8 @@ _ శతధన్వువధ సందర్భమున హరివంశ ప
 
 ---
 
-[Visit Sundarayya Website](https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau)
+[Sundarayya Vignana Kendram: kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa](https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau)
 
+---
+
+[Sundarayya Vignana Kendram: kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa](https://sundarayya.org/jaaasauvaaa)

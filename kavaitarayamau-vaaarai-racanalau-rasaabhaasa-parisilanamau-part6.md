@@ -547,5 +547,8 @@ Reference: https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa
 
 ---
 
-[Visit Sundarayya Website](https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau)
+[Sundarayya Vignana Kendram: kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa](https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau)
 
+---
+
+[Sundarayya Vignana Kendram: kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa](https://sundarayya.org/jaaasauvaaa)

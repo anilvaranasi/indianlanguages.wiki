@@ -401,3 +401,7 @@ Harivamsa Purva Bhaga - Introduction: Erra's authorship as Prabandha Parameshvar
 
 ---
 *Analysis generated via close reading of lines 12001-16000. File saved as requested.*
+
+---
+
+[Sundarayya Vignana Kendram: kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa](https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau)

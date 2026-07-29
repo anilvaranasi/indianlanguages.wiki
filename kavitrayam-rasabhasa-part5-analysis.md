@@ -344,3 +344,7 @@ Full raw text preserved in original md.
   - Suggest to re-OCR Sanskrit footnotes with Sanskrit OCR model.
 
 ---
+
+---
+
+[Sundarayya Vignana Kendram: kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa](https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau)

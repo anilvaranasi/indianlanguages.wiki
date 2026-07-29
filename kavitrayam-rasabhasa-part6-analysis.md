@@ -266,3 +266,6 @@ Normalized from OCR: `కార్ముకవెక్కు వెళ్ళి
 ---
 **Report generated from Part 6 only, following structure of Part 1 analysis.**
 
+---
+
+[Sundarayya Vignana Kendram: kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa](https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau)

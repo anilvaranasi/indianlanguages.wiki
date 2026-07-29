@@ -237,4 +237,8 @@ Narrated order in file: Front matter (2005) -> Forewords (2000) -> TOC (future c
 - Close reading confidence: High for front matter and Sanskrit background section; medium for TOC inference.
 - Offer: If you upload Part 2-6, I can continue chapter-level summary, expand glossary (esp. battle terms in Harivamsa), and build full character graph linking Ravana, Hiranyakashipu, Kamsa arcs.
 
-[Visit Sundarayya Website](https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau)
+[Sundarayya Vignana Kendram: kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa](https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau)
+
+---
+
+[Sundarayya Vignana Kendram: kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa](https://sundarayya.org/jaaasauvaaa)
