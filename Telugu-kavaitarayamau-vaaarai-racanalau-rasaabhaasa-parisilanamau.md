@@ -20528,4 +20528,4 @@ _ యంత ల. శై ౧ వ. తల ర
 రచనలు : భారతి, స్రవంతి మొదలైన పత్రికలలో 1972 నుండి అనేక
 వ్యానాలు ప్రచురితం
 
-reference: https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau
+reference: [Visit Sundarayya Website](https://sundarayya.org/kavaitarayamau-vaaarai-racanalau-rasaaabhaaasa-paraisaiilanamau)
