@@ -1,10 +1,10 @@
 # Analysis: ushodaya-yugam
 
-> **Model:** gemma3:1b  
+> **Model:** qwen3-vl:8b  
 > **Source:** https://sundarayya.org/usaoodaya-yaugam  
-> **Date:** 2026-07-30 17:43  
+> **Date:** 2026-07-30 23:59  
 > **Chunks:** 31  
-> **Total time:** 143.1 min  
+> **Total time:** 3.2 min  
 
 ---
 
